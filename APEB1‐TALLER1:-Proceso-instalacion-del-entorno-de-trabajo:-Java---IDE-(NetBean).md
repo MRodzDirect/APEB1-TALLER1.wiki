@@ -9,3 +9,5 @@ Estudiante: Marco Abarca Rodriguez
 
  + [Descargar](https://www.oracle.com/java/technologies/downloads/#java21) el JDK del [repositorio de Oracle](https://www.oracle.com/java/technologies/downloads/#java21)
  + Instalar el JDK:
+
+![1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/blob/main/Captura%20de%20pantalla%202023-10-12%20220356.png)
