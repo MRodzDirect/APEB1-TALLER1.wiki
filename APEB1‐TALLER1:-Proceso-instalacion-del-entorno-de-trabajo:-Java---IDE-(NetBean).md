@@ -8,4 +8,4 @@ Estudiante: Marco Abarca Rodriguez
 1. Instalacion del lenguaje de alto nivel: Java
 
  + [Descargar](https://www.oracle.com/java/technologies/downloads/#java21) el JDK del [repositorio de Oracle](https://www.oracle.com/java/technologies/downloads/#java21)
- + Instalar el JDK
+ + Instalar el JDK:
