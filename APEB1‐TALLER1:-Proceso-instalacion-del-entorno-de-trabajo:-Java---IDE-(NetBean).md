@@ -2,8 +2,12 @@
 
 ## Datos academicos:
 
-### Asignatura: Introduccion a la Programacion
-### Estudiante: Marco Abarca Rodriguez
+### Asignatura:  
+***
+Introduccion a la Programacion
+### Estudiante: 
+***
+ Marco Abarca Rodriguez
 
 ## 1. Instalacion del lenguaje de alto nivel: Java
 
