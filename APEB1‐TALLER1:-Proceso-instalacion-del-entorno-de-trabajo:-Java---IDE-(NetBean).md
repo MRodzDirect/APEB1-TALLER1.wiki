@@ -20,4 +20,5 @@ Introduccion a la Programacion
 ## 1.- (Pregunta) Instalando NetBeans 
 ***
 Te pide todos los componentes como se muestra en la imagen, pero de no instalarse JavaEE (que es empleado para editar codigo web o crear programas que funcionan en linea), ¿Podria quizas generate algun error si se trata de compilar un programa solo por medio de escritorio?.
+
 ![Netbeans installation - No JavaEE](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/0380a34d-c27c-4069-98be-8839bdbc24f9)
