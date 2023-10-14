@@ -21,7 +21,10 @@ Introduccion a la Programacion
 + Verificar que instalamos correctamente ( En este caso, instalamos Java JDK 20 para poder utilizar Netbeans V.19)
 ![Java installation- Check1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/2f8cf339-9ac6-44b0-bbc1-faa34c99a91f)
 
+## 2.- Instalacion de programa IDE (Entorno de Desarrolador Integrado): NetBeans
+
 + Instalamos la [ultima version](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) de [NetBeans](https://netbeans.apache.org/download/archive/index.html)
+
 
 # Consideraciones en la instalacion:
 ## 1.- Sistema Operativo Usado en este Proyecto
