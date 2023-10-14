@@ -28,7 +28,7 @@ Introduccion a la Programacion
 
 # Consideraciones en la instalacion:
 ## 1.- Sistema Operativo Usado en este Proyecto
-Windows 10 Pro
+Windows 10 Pro V.22H2 Build (19045.3448)
 
 ## 2.- (Pregunta) Instalando NetBeans
 Te pide todos los componentes como se muestra en la imagen, pero de no instalarse JavaEE (que es empleado para editar codigo web o crear programas que funcionan en linea), ¿Podria quizas generate algun error si se trata de compilar un programa solo por medio de escritorio?.
