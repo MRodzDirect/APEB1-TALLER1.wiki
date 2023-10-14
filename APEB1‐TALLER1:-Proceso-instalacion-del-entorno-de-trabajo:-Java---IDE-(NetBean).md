@@ -30,15 +30,17 @@ Introduccion a la Programacion
 
 + Una vez instalado correctamente abrimos la app, Damos clic a la pestaña _File_ → Clic _New Project_ → Seleccionamos en este caso _Java with Ant_ → Nombramos a nuestro gusto el projecto → Clic _Next_ y ya esta creado
 
-**IMPORTANTE:** Recordar la ruta de creacion o carpeta en donde esta nuestro projecto, ejm: C:\Usuarios\Yo\MiProjecto1
+**IMPORTANTE:** Recordar la ruta de creacion o carpeta en donde esta nuestro projecto (Puesto que hay usaremos y correremos el projecto), ejm: C:\Usuarios\Yo\MiProjecto1
 
 ## 4.- Correr codigo en el IDE
 
-+Escribir nuestra primera linea de codigo
++ Escribir nuestra primera linea de codigo
 
 ![1st Code Line - IDE](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/00a6ec77-c03b-4c1b-a725-4758451f1929)
 
 + Clic Izquierdo y Clic en _Run_; o pulsar _Shift_ + _F6_ en el teclado
+![Program Run - Success1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/d9638f56-d579-4b87-9ee6-ea3aa325a4e0)
+
 # Consideraciones en la instalacion:
 ## 1.- Sistema Operativo Usado en este Proyecto
 Windows 10 Pro 22H2 Build (19045.3448)
