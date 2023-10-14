@@ -26,14 +26,19 @@ Introduccion a la Programacion
 
 + Instalamos la [ultima version](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) de [NetBeans](https://netbeans.apache.org/download/archive/index.html) considerando instalar los componentes señalados en la subseccion "2.- (Pregunta) Instalando NetBeans" de este documento ( con fines de ahorro de espacio)
 
-3.- Correr codigo por medio del IDE
+## 3.- Crear un projecto por medio del IDE
 
-Una vez instalado correctamente abrimos la app, Damos clic a la pestaña File → Clic New Project → Seleccionamos en este caso Java with Ant → Nombramos a nuestro gusto el projecto → Clic siguiente y esta creado
++ Una vez instalado correctamente abrimos la app, Damos clic a la pestaña _File_ → Clic _New Project_ → Seleccionamos en este caso _Java with Ant_ → Nombramos a nuestro gusto el projecto → Clic _Next_ y ya esta creado
 
-**IMPORTANTE:** Recordar la ruta de creacion o carpeta en donde esta nuestro projecto
+**IMPORTANTE:** Recordar la ruta de creacion o carpeta en donde esta nuestro projecto, ejm: C:\Usuarios\Yo\MiProjecto1
 
+## 4.- Correr codigo en el IDE
 
++Escribir nuestra primera linea de codigo
 
+![1st Code Line - IDE](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/00a6ec77-c03b-4c1b-a725-4758451f1929)
+
++ Clic Izquierdo y Clic en _Run_; o pulsar _Shift_ + _F6_ en el teclado
 # Consideraciones en la instalacion:
 ## 1.- Sistema Operativo Usado en este Proyecto
 Windows 10 Pro 22H2 Build (19045.3448)
