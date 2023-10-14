@@ -39,7 +39,8 @@ Introduccion a la Programacion
 ![1st Code Line - IDE](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/00a6ec77-c03b-4c1b-a725-4758451f1929)
 
 + Clic Izquierdo y Clic en _Run_; o pulsar _Shift_ + _F6_ en el teclado
-![Program Run - Success1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/d9638f56-d579-4b87-9ee6-ea3aa325a4e0)
+
+![RunSuccess_1st Code Line - IDE](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/1c66eea7-c9c9-46f6-9a2c-1dea3a9fb361)
 
 # Consideraciones en la instalacion:
 ## 1.- Sistema Operativo Usado en este Proyecto
