@@ -20,11 +20,18 @@ Introduccion a la Programacion
 
 + Verificar que instalamos correctamente ( En este caso, instalamos Java JDK 20 para poder utilizar Netbeans V.19)
 
-![Java installation- Check1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/4af37a83-1f1e-458d-87fa-06e8f38eef2d)
+![Java installation- Check1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/8eee5308-69c8-42ef-ac10-a22f8dc53975)
 
 ## 2.- Instalacion de programa IDE (Entorno de Desarrolador Integrado): NetBeans
 
 + Instalamos la [ultima version](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) de [NetBeans](https://netbeans.apache.org/download/archive/index.html)
+
+3.- Correr codigo por medio del IDE
+
+Una vez instalado correctamente abrimos la app, Damos clic a la pestaña File → Clic New Project → Seleccionamos en este caso Java with Ant → Nombramos a nuestro gusto el projecto → Clic siguiente y esta creado
+
+**IMPORTANTE:** Recordar la ruta de creacion o carpeta en donde esta nuestro projecto
+
 
 
 # Consideraciones en la instalacion:
