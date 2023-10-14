@@ -16,7 +16,7 @@ Introduccion a la Programacion
  + [Descargar](https://www.oracle.com/java/technologies/downloads/#java21) el JDK del [repositorio de Oracle](https://www.oracle.com/java/technologies/downloads/#java21)
  + Instalar el JDK:
 
-![1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/blob/main/java.png)
+![Java](https://github.com/MRodzDirect/APEB1-TALLER1/blob/main/java.png)
 
 + Verificar que instalamos correctamente ( En este caso, instalamos Java JDK 20 para poder utilizar Netbeans V.19)
 
