@@ -19,7 +19,8 @@ Introduccion a la Programacion
 ![1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/blob/main/java.png)
 
 + Verificar que instalamos correctamente ( En este caso, instalamos Java JDK 20 para poder utilizar Netbeans V.19)
-![Java installation- Check1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/2f8cf339-9ac6-44b0-bbc1-faa34c99a91f)
+
+![Java installation- Check1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/4af37a83-1f1e-458d-87fa-06e8f38eef2d)
 
 ## 2.- Instalacion de programa IDE (Entorno de Desarrolador Integrado): NetBeans
 
