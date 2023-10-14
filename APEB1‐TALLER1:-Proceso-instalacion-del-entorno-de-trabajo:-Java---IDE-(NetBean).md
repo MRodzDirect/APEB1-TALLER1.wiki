@@ -24,7 +24,7 @@ Introduccion a la Programacion
 
 ## 2.- Instalacion de programa IDE (Entorno de Desarrolador Integrado): NetBeans
 
-+ Instalamos la [ultima version](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) de [NetBeans](https://netbeans.apache.org/download/archive/index.html)
++ Instalamos la [ultima version](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) de [NetBeans](https://netbeans.apache.org/download/archive/index.html) considerando instalar los componentes señalados en la subseccion "2.- (Pregunta) Instalando NetBeans" de este documento ( con fines de ahorro de espacio)
 
 3.- Correr codigo por medio del IDE
 
