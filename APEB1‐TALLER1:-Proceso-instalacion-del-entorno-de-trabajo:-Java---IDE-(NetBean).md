@@ -14,11 +14,13 @@ Introduccion a la Programacion
 ## 1. Instalacion del lenguaje de alto nivel: Java
 
  + [Descargar](https://www.oracle.com/java/technologies/downloads/#java21) el JDK del [repositorio de Oracle](https://www.oracle.com/java/technologies/downloads/#java21)
+
+<p align="center">
+<img src="https://github.com/MRodzDirect/APEB1-TALLER1/assets/147772912/0fb5bed5-2108-45ea-89c7-0496c71996ea" width="300" height="200" />
+</p>
+
  + Instalar el JDK:
-
-![Java](https://github.com/MRodzDirect/APEB1-TALLER1/blob/main/java.png)
-
-+ Verificar que instalamos correctamente ( En este caso, instalamos Java JDK 20 para poder utilizar Netbeans V.19)
+ + Verificar que instalamos correctamente ( En este caso, instalamos Java JDK 20 para poder utilizar Netbeans V.19)
 
 ![Java installation- Check1](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/8eee5308-69c8-42ef-ac10-a22f8dc53975)
 
