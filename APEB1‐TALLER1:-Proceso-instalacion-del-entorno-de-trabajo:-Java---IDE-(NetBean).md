@@ -28,7 +28,7 @@ Introduccion a la Programacion
 
 ## 2.- Instalacion de programa IDE (Entorno de Desarrolador Integrado): NetBeans
 
-+ Instalamos la [ultima version](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) de [NetBeans](https://netbeans.apache.org/download/archive/index.html) considerando instalar solo los componentes señalados en la subseccion [Pregunta: Instalando NetBeans](https://github.com/MRodzDirect/APEB1-TALLER1/wiki/APEB1%E2%80%90TALLER1:-Proceso-instalacion-del-entorno-de-trabajo:-Java---IDE-(NetBean)#2--pregunta-instalando-netbeans) de este documento (aplicar este proceso con fines de ahorro de espacio del disco duro)
++ Instalamos la [ultima version](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) de [NetBeans](https://netbeans.apache.org/download/archive/index.html) ; (opcional) considerando instalar solo los componentes señalados en la subseccion [Pregunta: Instalando NetBeans](https://github.com/MRodzDirect/APEB1-TALLER1/wiki/APEB1%E2%80%90TALLER1:-Proceso-instalacion-del-entorno-de-trabajo:-Java---IDE-(NetBean)#2--pregunta-instalando-netbeans) de este documento (aplicar este proceso con fines de ahorro de espacio del disco duro)
 
 <p align="center">
 <img src="https://github.com/MRodzDirect/APEB1-TALLER1/assets/147772912/68a54cc4-2d05-4259-910c-80973a364b44" />
