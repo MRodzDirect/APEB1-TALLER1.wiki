@@ -39,7 +39,7 @@ Introduccion a la Programacion
 
 + Una vez instalado correctamente abrimos la app, Damos clic a la pestaña _File_ → Clic _New Project_ → Seleccionamos en este caso _Java with Ant_ → Nombramos a nuestro gusto el projecto → Clic _Next_ y ya esta creado
 
-**IMPORTANTE:** Recordar la ruta de creacion o carpeta en donde esta nuestro projecto (Puesto que hay usaremos y correremos el projecto), ejm: C:\Usuarios\Yo\MiProjecto1
+**IMPORTANTE:** Recordar la ruta de creacion o carpeta en donde esta nuestro projecto (Puesto que ahí usaremos y correremos el projecto), ejm: C:\Usuarios\Yo\MiProjecto1
 
 ## 4.- Correr codigo en el IDE
 
