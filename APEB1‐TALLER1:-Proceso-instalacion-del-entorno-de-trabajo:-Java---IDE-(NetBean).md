@@ -16,7 +16,9 @@ Introduccion a la Programacion
  + [Descargar](https://www.oracle.com/java/technologies/downloads/#java21) el JDK del [repositorio de Oracle](https://www.oracle.com/java/technologies/downloads/#java21)
 
 <p align="center">
-<img src="https://github.com/MRodzDirect/APEB1-TALLER1/assets/147772912/0fb5bed5-2108-45ea-89c7-0496c71996ea" width="300" height="200" />
+<img src="https://github.com/MRodzDirect/APEB1-TALLER1/assets/147772912/0fb5bed5-2108-45ea-89c7-0496c71996ea" width="300" height="200" > 
+
+<img src="https://github.com/MRodzDirect/APEB1-TALLER1/blob/main/java.png" width="230" height="230" >
 </p>
 
  + Instalar el JDK:
