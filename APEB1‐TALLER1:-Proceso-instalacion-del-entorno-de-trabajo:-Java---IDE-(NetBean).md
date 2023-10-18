@@ -26,7 +26,7 @@ Introduccion a la Programacion
 
 ## 2.- Instalacion de programa IDE (Entorno de Desarrolador Integrado): NetBeans
 
-+ Instalamos la [ultima version](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) de [NetBeans](https://netbeans.apache.org/download/archive/index.html) considerando instalar los componentes señalados en la subseccion [2.- (Pregunta) Instalando NetBeans]( de este documento ( con fines de ahorro de espacio)
++ Instalamos la [ultima version](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) de [NetBeans](https://netbeans.apache.org/download/archive/index.html) considerando instalar solo los componentes señalados en la subseccion [Experimental: Instalando NetBeans](https://github.com/MRodzDirect/APEB1-TALLER1/wiki/APEB1%E2%80%90TALLER1:-Proceso-instalacion-del-entorno-de-trabajo:-Java---IDE-(NetBean)#2--pregunta-instalando-netbeans) de este documento ( con fines de ahorro de espacio)
 
 ## 3.- Crear un projecto por medio del IDE
 
@@ -48,7 +48,7 @@ Introduccion a la Programacion
 ## 1.- Sistema Operativo Usado en este Proyecto
 Windows 10 Pro 22H2 Build (19045.3448)
 
-## 2.- (Pregunta) Instalando NetBeans
+## 2.- (Experimental) Instalando NetBeans
 Te pide todos los componentes como se muestra en la imagen, pero de no instalarse JavaEE (que es empleado para editar codigo web o crear programas que funcionan en linea), ¿Podria quizas generate algun error si se trata de compilar un programa solo por medio de escritorio?.
 
 ![Netbeans installation - No JavaEE](https://github.com/001-DM-Rodriguez-100/APEB1-TALLER1/assets/147772912/0380a34d-c27c-4069-98be-8839bdbc24f9)
