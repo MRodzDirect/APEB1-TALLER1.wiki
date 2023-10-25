@@ -1,4 +1,4 @@
-# **Para crear nuevos projectos en Github:**
+# **Para crear nuevos projectos y sincronizarlos en Github:**
 Ejecutamos los pasos previamente descritos por el docente en el EVA. Luego...
 ## Chequeamos nuestro actual repositorio ##
 
@@ -26,7 +26,7 @@ Lo abrimos y confirmamos que ahi esta el mismo codigo que escribimos en Netbeans
 
 ![Asset4](https://github.com/MRodzDirect/APEB1-TALLER1/assets/147772912/18e3b7a8-e339-45ee-b81a-8841df058a25)
 
-
+## **Sincronizar los cambios al repositorio**
 
 De tal manera al realizar cualquier cambio a nuestro codigo. Para sincronizarlo a nuestro repo ejecutamos los comandos
 
@@ -39,5 +39,3 @@ Y finalmente verificamos que la sincronizacion se efectuo cuando hacemos
 Y chequeamos nuestro repositorio:
 
 ![Asset9](https://github.com/MRodzDirect/APEB1-TALLER1/assets/147772912/33b616ed-892f-421a-a8f7-ca65d024448a)
-
-Muchas Gracias
